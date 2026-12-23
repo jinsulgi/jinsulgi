@@ -1,16 +1,13 @@
-## Hi there 👋
+I'm Morgane, a data science student in France. Most of my projects start from data I collected or cleaned myself (a survey, a scraped website, millions of song lyrics) and end with a statistical test and a written report.
 
-<!--
-**jinsulgi/jinsulgi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Research projects**
 
-Here are some ideas to get you started:
+- [2026-projet-personnel-LPSDD-AHMEDALI-Morgane](https://github.com/jinsulgi/2026-projet-personnel-LPSDD-AHMEDALI-Morgane): did K-pop become more English between 2000 and 2022? I filtered 5 million Genius lyrics down to 30,462 K-pop songs and measured how much English they contain, and how varied it is. (In French.)
+- [Twitch-Users-Analysis](https://github.com/jinsulgi/Twitch-Users-Analysis): are younger people the main audience on Twitch? I surveyed 142 people and ran a multiple regression. It turned out older respondents watch more.
+- [Doctissimo-Articles-Analysis](https://github.com/jinsulgi/Doctissimo-Articles-Analysis): did COVID-19 change medical news for the general public? I scraped 79,708 articles from Doctissimo, sorted them into 14 topics and compared three periods with a two-way ANOVA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Portfolio**
+
+- [portfolio](https://github.com/jinsulgi/portfolio): a small website with a write-up of each project and its figures.
+
+I mostly work in Python (pandas, statsmodels, SciPy, spaCy, seaborn), collect data with requests and BeautifulSoup, and write my reports in French and English.
