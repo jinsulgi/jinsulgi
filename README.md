@@ -2,7 +2,7 @@ I'm Morgane, a data science student at PSL University in Paris, in the CPES prog
 
 **Research projects**
 
-- [2026-projet-personnel-LPSDD-AHMEDALI-Morgane](https://github.com/jinsulgi/2026-projet-personnel-LPSDD-AHMEDALI-Morgane): did K-pop become more English between 2000 and 2022? I filtered 5 million Genius lyrics down to 30,462 K-pop songs and measured how much English they contain, and how varied it is. (In French.)
+- [Kpop-Lyrics-Analysis](https://github.com/jinsulgi/2026-projet-personnel-LPSDD-AHMEDALI-Morgane): did K-pop become more English between 2000 and 2022? I filtered 5 million Genius lyrics down to 30,462 K-pop songs and measured how much English they contain, and how varied it is. (In French.)
 - [Twitch-Users-Analysis](https://github.com/jinsulgi/Twitch-Users-Analysis): are younger people the main audience on Twitch? I surveyed 142 people and ran a multiple regression. It turned out older respondents watch more.
 - [Doctissimo-Articles-Analysis](https://github.com/jinsulgi/Doctissimo-Articles-Analysis): did COVID-19 change how a French health website covers respiratory diseases? I scraped Doctissimo, had a local LLM (Mistral NeMo) label 13,500 articles, and ran a chi-square test and a logistic regression. Coverage jumped during the pandemic, then fell below its pre-COVID level.
 
