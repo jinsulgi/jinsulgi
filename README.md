@@ -1,4 +1,4 @@
-I'm Morgane, a data science student at PSL University in Paris. Most of my projects start from data I collected or cleaned myself (a survey, a scraped website, millions of song lyrics) and end with a statistical test and a written report.
+I'm Morgane, a data science student at PSL University in Paris, in the CPES programme (a three-year interdisciplinary bachelor's degree). Most of my projects start from data I collected or cleaned myself (a survey, a scraped website, millions of song lyrics) and end with a statistical test and a written report.
 
 **Research projects**
 
