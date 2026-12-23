@@ -9,6 +9,7 @@ I'm Morgane, a data science student at PSL University in Paris, in the CPES prog
 **Machine learning projects**
 
 - [shojo-live-action-prediction](https://github.com/jinsulgi/shojo-live-action-prediction): can a shōjo manga's metadata predict whether it gets a live-action adaptation? I scraped 991 titles from the MyAnimeList API, annotated them by hand and compared a logistic regression, a LASSO and a neural network. The simplest model won.
+- [steam-game-score-prediction](https://github.com/jinsulgi/steam-game-score-prediction): can we predict a video game's score from its Steam page? With Arno De Sousa-Kornhauser, we engineered features for 53,199 games and compared linear, LASSO and Ridge regressions. The best ones predict the share of positive reviews within about 15 points.
 
 I mostly work in Python (pandas, statsmodels, SciPy, scikit-learn, spaCy, seaborn), collect data with requests, BeautifulSoup and public APIs, and write my reports in French and English.
 
