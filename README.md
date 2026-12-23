@@ -1,4 +1,4 @@
-I'm Morgane, a data science student in France. Most of my projects start from data I collected or cleaned myself (a survey, a scraped website, millions of song lyrics) and end with a statistical test and a written report.
+I'm Morgane, a data science student at PSL University in Paris. Most of my projects start from data I collected or cleaned myself (a survey, a scraped website, millions of song lyrics) and end with a statistical test and a written report.
 
 **Research projects**
 
@@ -7,3 +7,5 @@ I'm Morgane, a data science student in France. Most of my projects start from da
 - [Doctissimo-Articles-Analysis](https://github.com/jinsulgi/Doctissimo-Articles-Analysis): did COVID-19 change medical news for the general public? I scraped 79,708 articles from Doctissimo, sorted them into 14 topics and compared three periods with a two-way ANOVA.
 
 I mostly work in Python (pandas, statsmodels, SciPy, spaCy, seaborn), collect data with requests and BeautifulSoup, and write my reports in French and English.
+
+You can reach me on [LinkedIn](https://www.linkedin.com/in/morgane-ahmed-ali-3a82972a7/).
